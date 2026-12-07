@@ -44,7 +44,7 @@ public class LoginServlet extends HttpServlet {
 				e.printStackTrace();
 			}
 		}else {//불일치
-			response.sendRedirect(request.getContextPath()+"/login.jsp");
+			response.sendRedirect(request.getContextPath()+"/login.jsp?error=1");
 		}
 	}
 }
@@ -53,3 +53,5 @@ public class LoginServlet extends HttpServlet {
 //쿠키기억,삭제는 여기서.
 
 //옵션 취소시 쿠키시간을 0초로
+
+//리다렉트시 오류코드를 get으로 보내어 실패했음을 알림

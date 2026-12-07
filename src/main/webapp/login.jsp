@@ -27,7 +27,7 @@
 	
 	%>
 		id : 
-		<input id=id name=id value=<%=id%>><br>
+		<input id=id name=id value=<%=id %>><br>
 		pwd : 
 		<input id=pwd name=pwd value=<%=pwd%>><br> 
 	<%}else
@@ -38,6 +38,9 @@
 		<input id=pwd name=pwd><br>
 	<%} %>
 		<input type="checkbox" checked="checked" name=checkbox> id 기억<br>
+		<%if(request.getParameter("error")!=null){ %>
+		id 또는 pw가 불일치<br>
+		<%} %>
 		<button> Login </button>
 	</form>
 </body>
@@ -46,3 +49,4 @@
 <!-- 3. 체크막스 생성, 쿠키기억을 위한 체크박스.
 	쿠기에서 id와 pwd꺼내오기
  -->
+ <!-- 4. 비밀번호 실패시 메시지를 남길것 -->
